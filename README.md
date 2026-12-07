@@ -8,7 +8,7 @@ A Lua ReaScript for giving programmed piano MIDI a more musical attack, release,
 
 [Open the Piano Humanizer studio](https://forsakenhug.github.io/reaper-piano-humanizer/). Load a local MIDI, choose a phrasing profile, compare the two versions on the same sampled Yamaha C5 piano, and watch the falling notes light up according to velocity. The optional repeated-note cleanup shortens earlier releases on the same pitch, track, and MIDI channel without removing notes. Files stay in your browser; nothing is uploaded. [Piano sample attribution](site/piano/ATTRIBUTION.md).
 
-Don't have a MIDI file on hand? Click **Load demo** to open the built-in piano sketch already humanized and ready to play.
+Don't have a MIDI file? Click **Load demo** to load and humanize the built-in piano sketch, then press **Play** to hear it.
 
 **Keyboard shortcut:** Load a MIDI file or the demo, focus the piano roll, and press **A** to switch between **Original** and **Humanized** without losing your place. The shortcut is ignored while a form control has focus.
 
